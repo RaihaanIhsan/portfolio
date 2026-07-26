@@ -1,11 +1,11 @@
 export const profile = {
   name: "Fathima Raihaan Ihsan",
-  displayName: "Rai",
+  displayName: "Raihaan Ihsan",
   role: "Software Engineer",
   tagline: "I build across ML systems, computer vision research, and applied AI.",
   bio: "Final-year Software Engineering student at NED University of Engineering and Technology, Karachi, working across research, full-stack development, and ML engineering. My focus spans Green AI, multilingual LLM safety, computer vision, and IoT systems — with hands-on work ranging from a funded agricultural AI startup to safety research fellowships.",
   location: "Karachi, Pakistan",
-  email: "your.email@example.com", // TODO: replace
+  email: "raihaanihsan21001@gmail.com", 
   github: "https://github.com/RaihaanIhsan",
   linkedin: "https://linkedin.com/in/raihaan-ihsan",
 };
